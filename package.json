@@ -24,12 +24,12 @@
     "microsoft-cognitiveservices-speech-sdk": "^1.7.0",
     "microsoft-speech-browser-sdk": "0.0.12",
     "rxjs": "^6.4.0",
-    "serialize-javascript": "^3.1.0",
+    "serialize-javascript": "^7.1.5",
     "tslib": "^1.10.0",
     "zone.js": "~0.9.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~0.803.12",
+    "@angular-devkit/build-angular": "~21.2.33",
     "@angular/cli": "~8.3.12",
     "@angular/compiler-cli": "~8.2.11",
     "@angular/language-service": "~8.2.11",
